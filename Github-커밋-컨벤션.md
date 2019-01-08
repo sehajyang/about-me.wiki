@@ -14,5 +14,5 @@
 바뀌는 파일명이 많은 경우 핵심이 되는 파일명을 씁니다.  
 ex)
 ~~~
-> Mod TestClass.java 메소드xx 수정
+Mod TestClass.java 메소드xx 수정
 ~~~
