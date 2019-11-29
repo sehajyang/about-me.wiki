@@ -16,3 +16,14 @@ ex)
 ~~~
 Mod TestClass.java 메소드xx 수정
 ~~~
+
++ 2019.11.20 이후로 다음의 컨벤션을 따릅니다.
+```
+feat (feature)
+fix (bug fix)
+docs (documentation)
+style (formatting, missing semi colons, …)
+refactor
+test (when adding missing tests)
+chore (updating grunt tasks etc; no production code change)
+```
